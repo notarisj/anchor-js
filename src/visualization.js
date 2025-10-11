@@ -172,16 +172,6 @@ class Visualization {
             .text(`R` + round);
     }
 
-    resetVisualization() {
-        this.removeAllRounds();
-        this.nodes.forEach(node => { node.rounds = []; node.pendingAccepts = 0; });
-    }
-
-    removeAllRounds() {
-        g.selectAll("circle").filter((d, i, nodes) => d3.select(nodes[i]).attr("fill") === "lightgreen").remove();
-        g.selectAll("text").filter((d, i, nodes) => nodes[i].textContent.startsWith("R")).remove();
-    }
-
     findRound(rounds, roundId) {
         return rounds.find(r => r.id === roundId);
     }

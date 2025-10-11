@@ -4,7 +4,6 @@ const Visualization = require('./visualization');
 const Utils = require('./utils');
 
 const sendMessageButton = document.getElementById("sendMessageButton");
-const resetButton = document.getElementById("resetButton");
 const clientSelect = document.getElementById("clientSelect");
 
 const popover1 = document.getElementById("popoverButton1");
@@ -292,7 +291,6 @@ document.addEventListener('keydown', function(event) {
     }
 });
 
-resetButton.addEventListener("click", visualization.resetVisualization);
 
 // Simulation of starting nodes and submitting rounds
 const nodeIds = [1, 2, 3];
