@@ -3,19 +3,19 @@
 class Utils {
 
     static updateRoundId(id, value) {
-        document.getElementById('roundId' + id).innerText = 'Current round ID: ' + value;
+        document.getElementById('roundId' + id).textContent = value;
     }
 
     static updateActiveRounds(id, value) {
-        document.getElementById('activeRounds' + id).innerText = 'Active Rounds: ' + value;
+        document.getElementById('activeRounds' + id).textContent = value;
     }
 
     static updateCommitedRounds(id, value) {
-        document.getElementById('committedRounds' + id).innerText = 'Committed Rounds: ' + value;
+        document.getElementById('committedRounds' + id).textContent = value;
     }
 
     static updateCommittedTransactions(id, value) {
-        document.getElementById('committedTransactions' + id).innerText = 'Committed Transactions: ' + value;
+        document.getElementById('committedTransactions' + id).textContent = value;
     }
 
     static displayCommittedRounds(id, committedRounds) {
